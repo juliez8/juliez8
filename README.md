@@ -1,40 +1,35 @@
-## Julie Zeng | Design Forward Software Engineer ⌨️🍵
 
-<!--
-**juliez8/juliez8** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Julie Zeng | Design-Driven Software Engineer ⌨️🍵
 
 <p align="center">
-  <img src="https://media1.tenor.com/m/nU1mN9NeT-0AAAAd/chiikawa-anime.gif" width="300" />
+  <img src="https://media1.tenor.com/m/nU1mN9NeT-0AAAAd/chiikawa-anime.gif" width="250" />
 </p>
 
+Hi, I'm Julie! (｡•̀ᴗ-)✧
 
-Hi everyone! My name is Julie and I'm an aspiring Software Engineer that also has an eye for design (｡•̀ᴗ-)✧ ⌨️💻 
+I'm a computer science senior at Wellesley College interested in building software at the intersection of engineering, design, and human-centered technology.
 
-🎓 CS @ Wellesley 
+I enjoy turning ideas into intuitive, functional products, from full-stack applications to AI-powered experiences.
 
-💻 Interests: Full-stack Development, Machine Learning, Product, Design
+### A little about me
 
-## Technologies & Skills 
+- 🎓 Studying Computer Science @ Wellesley College ('27)
+- 🤖 Previously building interactive robotic experiences @ MIT Media Lab
+- 🧠 Break Through Tech AI Fellow
+- 💻 Interested in full-stack engineering, applied AI, and product development
+- 🌱 Currently exploring AI-assisted development and building things from 0 → 1
+- 🍵 Fueled by matcha, Vietnamese coffee, and curiosity
 
-- **Languages:** Python, Java, TypeScript, JavaScript, SQL, C  
-- **Frameworks:** React, Next.js, Flask, Tailwind CSS  
-- **ML:** PyTorch, scikit-learn, Pandas, NumPy  
-- **Tools:** Git, UNIX, Vercel  
+### Technologies & Tools
 
-## Let's keep in touch and grab a matcha or viet coffee together 🍵☕️
+- **Languages:** Python, Java, TypeScript, JavaScript, SQL, C, Swift
+- **Web Development:** React, Next.js, Flask, Tailwind CSS, REST APIs
+- **AI & ML:** PyTorch, TensorFlow, scikit-learn, Pandas, NumPy
+- **Databases:** PostgreSQL, MySQL, Supabase
+- **Developer Tools:** Git, Unix, Vercel, Cursor, Claude Code, Codex
+- **Design:** Figma
+
+### Let's connect over matcha or Vietnamese coffee 🍵
 
 - Email: juliezeng8 [at] gmail [dot] com
-- LinkedIn: www.linkedin.com/in/julie-zeng
-
+- [LinkedIn](https://www.linkedin.com/in/julie-zeng)
