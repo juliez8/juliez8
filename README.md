@@ -1,5 +1,4 @@
-
-## Julie Zeng | Design-Driven Software Engineer ⌨️🍵
+## Julie Zeng | Product-Driven Software Engineer ⌨️🍵
 
 <p align="center">
   <img src="https://media1.tenor.com/m/nU1mN9NeT-0AAAAd/chiikawa-anime.gif" width="250" />
@@ -9,40 +8,25 @@ Hi, I'm Julie! (｡•̀ᴗ-)✧
 
 I'm a computer science senior at Wellesley College interested in building software at the intersection of engineering, design, and human-centered technology.
 
-I love turning my ideas into intuitive and fun(ctional) products <3
+I love turning my ideas into intuitive and fun(ctional) products ♡
 
 ### A little about me
 
-- 🎓 Studying Computer Science @ Wellesley College ('27)
-- 🤖 Previously building interactive robotic experiences @ MIT Media Lab
+- 🎓 CS @ Wellesley College ('27)
+- 🤖 Previously @ MIT Media Lab
 - 🧠 Break Through Tech AI Fellow
-- 💻 Interested in full-stack engineering, applied AI, and product development
+- 💻 Full-stack engineering, applied AI & product development
 
-### Technologies & Skills
+### My developer toolkit
 
-**Languages:** Python, Java, TypeScript, JavaScript, SQL, C, Swift
+[![Skills](https://skillicons.dev/icons?i=py,java,ts,js,c,swift,react,nextjs,flask,tailwind,pytorch,tensorflow,sklearn,postgres,mysql,supabase,git,vercel,figma&theme=light&perline=10)](https://skillicons.dev)
 
-[![Languages](https://skillicons.dev/icons?i=py,java,ts,js,c,swift&theme=light)](https://skillicons.dev)
-
-**Web Development:** React, Next.js, Flask, Tailwind CSS, REST APIs
-
-[![Web Development](https://skillicons.dev/icons?i=react,nextjs,flask,tailwind&theme=light)](https://skillicons.dev)
-
-**AI & ML:** PyTorch, TensorFlow, scikit-learn, Pandas, NumPy
-
-[![AI ML](https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=light)](https://skillicons.dev)
-
-**Databases:** PostgreSQL, MySQL, Supabase
-
-[![Databases](https://skillicons.dev/icons?i=postgres,mysql,supabase&theme=light)](https://skillicons.dev)
-
-**Developer Tools:** Git, Unix, Vercel, Cursor, Claude Code, Codex
-
-[![Tools](https://skillicons.dev/icons?i=git,vercel&theme=light)](https://skillicons.dev)
-
-**Design:** Figma
-
-[![Design](https://skillicons.dev/icons?i=figma&theme=light)](https://skillicons.dev)
+- **Languages:** Python, Java, TypeScript, JavaScript, SQL, C, Swift
+- **Web:** React, Next.js, Flask, Tailwind CSS, REST APIs
+- **AI/ML:** PyTorch, TensorFlow, scikit-learn, Pandas, NumPy
+- **Databases:** PostgreSQL, MySQL, Supabase
+- **Tools:** Git, Unix, Vercel, Cursor, Claude Code, Codex
+- **Design:** Figma
 
 ### Let's chat over matcha or viet coffee 🍵
 
