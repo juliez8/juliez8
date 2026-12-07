@@ -44,7 +44,13 @@ I enjoy turning ideas into intuitive, functional products, from full-stack appli
 
 [![Design](https://skillicons.dev/icons?i=figma&theme=light)](https://skillicons.dev)
 
-## Let's chat over matcha or viet coffee 🍵
+### Let's chat over matcha or viet coffee 🍵
 
 - Email: juliezeng8 [at] gmail [dot] com
 - [LinkedIn](https://www.linkedin.com/in/julie-zeng)
+
+### Contribution Activity 🐍
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/juliez8/juliez8/output/snake.svg" alt="Contribution snake animation" />
+</p>
