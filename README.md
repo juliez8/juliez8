@@ -20,14 +20,31 @@ I enjoy turning ideas into intuitive, functional products, from full-stack appli
 - 🌱 Currently exploring AI-assisted development and building things from 0 → 1
 - 🍵 Fueled by matcha, Vietnamese coffee, and curiosity
 
-### Technologies & Tools
+### Technologies & Skills
 
-- **Languages:** Python, Java, TypeScript, JavaScript, SQL, C, Swift
-- **Web Development:** React, Next.js, Flask, Tailwind CSS, REST APIs
-- **AI & ML:** PyTorch, TensorFlow, scikit-learn, Pandas, NumPy
-- **Databases:** PostgreSQL, MySQL, Supabase
-- **Developer Tools:** Git, Unix, Vercel, Cursor, Claude Code, Codex
-- **Design:** Figma
+**Languages:** Python, Java, TypeScript, JavaScript, SQL, C, Swift
+
+[![Languages](https://skillicons.dev/icons?i=py,java,ts,js,c,swift&theme=light)](https://skillicons.dev)
+
+**Web Development:** React, Next.js, Flask, Tailwind CSS, REST APIs
+
+[![Web Development](https://skillicons.dev/icons?i=react,nextjs,flask,tailwind&theme=light)](https://skillicons.dev)
+
+**AI & ML:** PyTorch, TensorFlow, scikit-learn, Pandas, NumPy
+
+[![AI ML](https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=light)](https://skillicons.dev)
+
+**Databases:** PostgreSQL, MySQL, Supabase
+
+[![Databases](https://skillicons.dev/icons?i=postgres,mysql,supabase&theme=light)](https://skillicons.dev)
+
+**Developer Tools:** Git, Unix, Vercel, Cursor, Claude Code, Codex
+
+[![Tools](https://skillicons.dev/icons?i=git,vercel&theme=light)](https://skillicons.dev)
+
+**Design:** Figma
+
+[![Design](https://skillicons.dev/icons?i=figma&theme=light)](https://skillicons.dev)
 
 ### Let's connect over matcha or Vietnamese coffee 🍵
 
