@@ -9,7 +9,7 @@ Hi, I'm Julie! (｡•̀ᴗ-)✧
 
 I'm a computer science senior at Wellesley College interested in building software at the intersection of engineering, design, and human-centered technology.
 
-I enjoy turning ideas into intuitive, functional products, from full-stack applications to AI-powered experiences.
+I love turning my ideas into intuitive and fun(ctional) products <3
 
 ### A little about me
 
