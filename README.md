@@ -17,8 +17,6 @@ I enjoy turning ideas into intuitive, functional products, from full-stack appli
 - 🤖 Previously building interactive robotic experiences @ MIT Media Lab
 - 🧠 Break Through Tech AI Fellow
 - 💻 Interested in full-stack engineering, applied AI, and product development
-- 🌱 Currently exploring AI-assisted development and building things from 0 → 1
-- 🍵 Fueled by matcha, Vietnamese coffee, and curiosity
 
 ### Technologies & Skills
 
@@ -46,7 +44,7 @@ I enjoy turning ideas into intuitive, functional products, from full-stack appli
 
 [![Design](https://skillicons.dev/icons?i=figma&theme=light)](https://skillicons.dev)
 
-### Let's connect over matcha or Vietnamese coffee 🍵
+## Let's chat over matcha or viet coffee 🍵
 
 - Email: juliezeng8 [at] gmail [dot] com
 - [LinkedIn](https://www.linkedin.com/in/julie-zeng)
